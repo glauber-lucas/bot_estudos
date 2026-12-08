@@ -1,0 +1,13 @@
+# Arquivos, metricas e historicos pessoais de cada aluno (nunca sobem para o Git)
+perfil-ativo.md
+cronograma-*.md
+plano-notebooklm-*.md
+painel-*.md
+historico-migrado-*.md
+dados-*/
+fontes-audio-*/
+pacote-migracao-*/
+*.db
+*.sqlite
+.DS_Store
+Thumbs.db
