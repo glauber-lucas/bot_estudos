@@ -6,6 +6,7 @@ painel-*.md
 historico-migrado-*.md
 dados-*/
 fontes-audio-*/
+provas-*/
 pacote-migracao-*/
 *.db
 *.sqlite

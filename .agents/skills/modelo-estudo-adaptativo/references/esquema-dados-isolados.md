@@ -1,6 +1,6 @@
 # Esquema de Dados Isolados por Indivíduo e Objetivo
 
-Cada perfil recebe um identificador único curto sem espaços nem acentos: **`<slug>`** (letras minúsculas, números e sublinhado, ex.: `tjsp`, `ana_oab`, `lucas_enem`). Todos os arquivos de dados ficam isolados e bloqueados pelo `.gitignore`.
+Cada perfil recebe um identificador único curto sem espaços nem acentos: **`<slug>`** (letras minúsculas, números e sublinhado, ex.: `concurso_x`, `ana_oab`, `lucas_enem`). Todos os arquivos de dados ficam isolados e bloqueados pelo `.gitignore`.
 
 ---
 
