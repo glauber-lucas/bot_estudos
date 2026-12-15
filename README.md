@@ -1,79 +1,39 @@
-# Bot de Estudos Adaptativo (Antigravity e OpenBot)
+# Starter Pack TJ-SP 2026/2027 — Escrevente Técnico Judiciário (Vunesp)
 
-Repositório estruturado para transformar qualquer workspace do **Google Antigravity** (ou do **OpenBot**) em um coach pessoal de estudos orientado por dados: sprints curtos com engenharia reversa da banca, trava anti-zero, revisão espaçada automática, fontes limpas para NotebookLM, mini-simulados cumulativos semanais, briefing diário por **Ciclo de Sono** e controle rigoroso em planilhas locais.
-
-A branch `main` contém **zero dados pessoais** e é **100% agnóstica a concurso ou exame**. Toda configuração, meta, histórico e planilha de métricas de cada aluno fica exclusivamente local (ou em repositório/branch pessoal) e protegida pelo `.gitignore`.
+Branch pronta do **Coach de Estudos Adaptativo** configurada com todo o conhecimento estrutural do **Edital nº 02/2026 do TJ-SP (prova em 14/03/2027)** — mantendo **zero dados pessoais** no repositório (cada aluno começa zerado em 2 minutos).
 
 ---
 
-## Starter Pack Pronto: Branch `tjsp-2026` (Escrevente TJ-SP)
+## Comece em 2 Minutos
 
-Vai prestar **Escrevente Técnico Judiciário do TJ-SP (Edital nº 02/2026 · Vunesp · prova em 14/03/2027)**?
-Existe uma branch pronta chamada **`tjsp-2026`** com todo o conhecimento estrutural do edital (matriz verticalizada zerada com 25 tópicos, pesos oficiais de 70 questões + Redação, atualizações legislativas de 2026, plano de 19 áudios para NotebookLM e radar de pegadinhas da Vunesp) e um **Mini-Onboarding de 3 perguntas** — mantendo **zero dados pessoais**:
-
-```bash
-git clone -b tjsp-2026 <URL-do-repositorio>
-```
-
----
-
-## Como o Motor Funciona no Dia a Dia (Ciclo de Sono)
-
-* **Cadência oficial (`1 New Conversation = 1 ciclo de sono`):** abra uma conversa nova ao iniciar seu dia de estudos (mesmo se acordar de tarde ou estudar de madrugada).
-* **Diagnóstico automático invisível:** ao iniciar o chat, o agente consulta `scripts/briefing_diario.py` e aplica [template-briefing-diario.md](.agents/skills/modelo-estudo-adaptativo/references/template-briefing-diario.md) sem expor termos técnicos:
-  * **Formato A (Briefing Completo):** na abertura geral do ciclo em `0 min`, mostrando relógio & marcos, choque de realidade (média ponderada, espelho por bloco e provas completas), revisões vencidas, meta em 3 patamares e alavancas.
-  * **Formato B (Micro-Briefing + Ação):** quando você já abre a conversa pedindo um sprint ou correção direta.
-  * **Formato C (`C1` / `C2`):** retomada no mesmo ciclo (`C1`) ou confirmação de madrugada `00:00–05:59` quando o ciclo anterior ainda está aberto (`C2`).
-  * **Formato D (Fechamento do Dia):** ao dizer `"fechei o dia"`, `"encerrar dia"` ou `"vou dormir"`, grava o encerramento e entrega um resumo frio com saldo, streak, média ponderada atualizada, variação do dia, ganho/vulnerabilidade e próximo passo.
-* **Revisão Espaçada Automática:** após cada bateria corrigida, o tópico recebe nova data de revisão conforme seu desempenho (`<70%` → `+1d`, `70%–84%` → `+3d`, `≥85%` → `+7d` ou `+15d` na consolidação).
-* **Confronto de Nota Fria:** o painel separa acerto em baterias curtas da média ponderada global e das provas antigas/simulados completos em relação à sua meta segura.
+1. Clone esta branch (ou baixe o ZIP da branch `tjsp-2026`):
+   ```bash
+   git clone -b tjsp-2026 <URL-do-repositorio>
+   ```
+2. Abra a pasta no **Google Antigravity** (ou **OpenBot**) e envie:
+   ```text
+   Oi, quero começar meus estudos para o TJ-SP.
+   ```
+3. Responda apenas às **3 perguntas do Mini-Onboarding** (RAJ/Comarca + cota, nível + carga horária e restrições/NotebookLM).
+4. O agente gera automaticamente o seu ambiente local zerado (`perfil-ativo.md`, `cronograma-tjsp.md`, `plano-notebooklm-tjsp.md`, `painel-tjsp.md` e os 4 CSVs em `dados-tjsp/`) e já inicia o 1º Sprint.
 
 ---
 
-## Cenário 1: Começar um novo aluno do zero (qualquer concurso ou exame)
+## O Que Vem Pronto na Pasta `pack-tjsp-2026/`
 
-Escolha a opção mais prática na branch `main`:
-
-* **Com conta no GitHub:** clone este repositório (ou faça *Use this template* / fork privado), abra a pasta no **Antigravity App** e envie `"Oi, quero começar meus estudos"`.
-* **Sem configurar Git no computador:** baixe em **Code > Download ZIP** no GitHub, extraia tudo em uma pasta vazia (garantindo que a pasta oculta `.agents` esteja lá), abra no **Antigravity App** e envie `"Oi, quero começar meus estudos"`.
-
-Como ainda não existe `perfil-ativo.md`, o agente inicia automaticamente as **5 perguntas do Onboarding Diagnóstico** e cria planilhas, cronograma e painel totalmente isolados para o seu objetivo.
-
----
-
-## Cenário 2: Continuar estudo migrado (com dados existentes)
-
-1. Clone o repositório (`git clone <URL-do-repositorio>`) ou abra a pasta local já preparada.
-2. Extraia seu pacote de dados na raiz da pasta (todos os arquivos pessoais são ignorados pelo `.gitignore` na branch `main`).
-3. Abra a pasta no **Antigravity App** e envie:
-
-```text
-Leia meu perfil-ativo.md, painel-<slug>.md e vamos retomar do próximo sprint.
-```
+| Arquivo | Conteúdo Técnico Reutilizável (100% Impessoal) |
+| :--- | :--- |
+| [guia-edital-2026.md](pack-tjsp-2026/guia-edital-2026.md) | Regras do Edital nº 02/2026 (70q + Redação eliminatória, 2ª a 10ª RAJ), atualizações críticas (**LC 1.441/2026** e **STF ADIs 7156/7236**), histórico de notas de corte (2014–2025) e sequência de provas antigas com lista do que pular |
+| [matriz-tjsp-zerada.csv](pack-tjsp-2026/matriz-tjsp-zerada.csv) | Matriz verticalizada oficial com os **25 microtópicos** do Anexo VIII (incluindo LC 1.441/2026 e ADIs STF 2026), todos zerados (`Pendente`) |
+| [cronograma-base-tjsp.md](pack-tjsp-2026/cronograma-base-tjsp.md) | Tabela oficial de pesos (70 questões + Redação), 3 pilares do método (Engenharia Reversa Vunesp, NotebookLM, Mini-Simulado Semanal) e grade semanal de referência |
+| [plano-notebooklm-base-tjsp.md](pack-tjsp-2026/plano-notebooklm-base-tjsp.md) | Arquitetura em **5 Cadernos e 19 Episódios** para tempos mortos + prompts prontos (*Modo 1 Deslocamento* e *Modo 2 Academia*) |
+| [radar-pegadinhas-vunesp.md](pack-tjsp-2026/radar-pegadinhas-vunesp.md) | Guia condensado das pegadinhas clássicas e trocas literais da Vunesp por tópico (`LP`, `DC`, `DA`, `DP`, `DPP`, `DPC`, `LI/NC`, `INF`, `RLM`, `MAT`, `ATU`) |
 
 ---
 
-## Cenário 3: Estudar no Celular/Web (Antigravity Remote Agents)
+## Rotina Diária e Privacidade
 
-Para manter a branch `main` 100% limpa como modelo e ainda estudar pelo celular em [antigravity.google](https://antigravity.google):
-
-1. Crie um **repositório privado** (ou uma **branch pessoal** isolada, ex.: `pessoal/<slug>`) a partir da `main`.
-2. Apenas nesse repositório/branch pessoal, ajuste o `.gitignore` caso queira versionar `perfil-ativo.md`, `dados-*/`, `painel-*.md`, `cronograma-*.md`, `plano-notebooklm-*.md` e `provas-*/`, e faça push para seu remoto privado.
-3. No celular, abra [antigravity.google](https://antigravity.google), conecte seu repositório privado na sua branch pessoal e estude de qualquer lugar com sincronização automática via Git.
-
----
-
-## Estrutura de Arquivos e Privacidade
-
-| Caminho | Função | Sobe para o GitHub? |
-| :--- | :--- | :---: |
-| `AGENTS.md` | Regra permanente com detecção de ciclo, revisão espaçada e método completo | Sim |
-| `scripts/briefing_diario.py` | Motor Python (stdlib) que consolida ciclo de sono, média ponderada, revisões e provas completas | Sim |
-| `.agents/skills/modelo-estudo-adaptativo/` | Skill principal + esquemas e templates (cronograma, NotebookLM e briefing diário) | Sim |
-| `.gitignore` | Bloqueia envio de qualquer dado, métrica ou histórico pessoal | Sim |
-| `perfil-ativo.md` | Perfil do aluno, banca, metas, marcos, restrições e fila de retomada | **Não** (ignorado) |
-| `dados-<slug>/` | 4 planilhas CSV (`matriz.csv`, `controle-diario.csv`, `sessoes.csv`, `avaliacoes.csv`) | **Não** (ignorado) |
-| `cronograma-<slug>.md`, `painel-<slug>.md`, `plano-notebooklm-<slug>.md` | Cronograma em sprints, placar/caderno de erros e plano de áudios | **Não** (ignorado) |
-| `historico-migrado-<slug>.md` | Memória estratégica e histórico resumido migrado de outra plataforma | **Não** (ignorado) |
-| `fontes-audio-<slug>/` | Textos limpos gerados para episódios do NotebookLM | **Não** (ignorado) |
-| `provas-<slug>/` | Cadernos de provas antigas e gabaritos em PDF | **Não** (ignorado) |
+- **Ciclo de Sono (`1 New Conversation = 1 ciclo de sono`):** abra uma conversa nova ao iniciar seu ciclo de estudos. O motor em `scripts/briefing_diario.py` calcula dinamicamente sua média ponderada (base 70q), revisões espaçadas vencidas (`+1d / +3d / +7d / +15d`), provas completas e saldo semanal nos **Formatos A, B, C e D**.
+- **Provas Antigas Vunesp:** baixe os PDFs oficiais diretamente da Vunesp/TJ-SP e salve em `provas-tjsp/`.
+- **Privacidade garantida pelo `.gitignore`:** todos os arquivos gerados para você (`perfil-ativo.md`, `dados-tjsp/`, `painel-tjsp.md`, `cronograma-tjsp.md`, `plano-notebooklm-tjsp.md`, `fontes-audio-tjsp/`, `provas-tjsp/`) são bloqueados pelo `.gitignore` e nunca sobem para esta branch pública.
+- **Sync entre Celular e PC (opcional):** se quiser estudar pelo **Antigravity Remote** no celular, crie um repositório privado ou uma branch pessoal isolada (`pessoal/tjsp`) conforme o `AGENTS.md`.
