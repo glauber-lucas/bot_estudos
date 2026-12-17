@@ -63,9 +63,10 @@ Leia `pack-tjsp-2026/guia-edital-2026.md`, `pack-tjsp-2026/cronograma-base-tjsp.
    - Nível inicial, carga horária (seg–sáb e domingo), duração do sprint, piso anti-zero (`25` ou `30` min), restrições cognitivas e formatos proibidos
    - `## Marcos e Prazos Críticos` (incluindo `14/03/2027`)
    - `## Fila Imediata de Retomada` (começando pelos blocos de maior peso/urgência, ex.: `LP-01`, `DC-01`, `INF-01`).
-2. **Criar `dados-tjsp/` com os 4 CSVs zerados:**
+2. **Criar `dados-tjsp/` com os CSVs zerados:**
    - Copie `pack-tjsp-2026/matriz-tjsp-zerada.csv` exatamente para `dados-tjsp/matriz.csv` (25 tópicos oficiais zerados).
-   - Crie `dados-tjsp/controle-diario.csv`, `dados-tjsp/sessoes.csv` e `dados-tjsp/avaliacoes.csv` apenas com os cabeçalhos oficiais de [esquema-dados-isolados.md](references/esquema-dados-isolados.md) (e tabelas SQL se estiver no OpenBot).
+   - Copie `pack-tjsp-2026/microtopicos-tjsp-zerados.csv` exatamente para `dados-tjsp/microtopicos.csv` (152 micro-unidades granulares zeradas).
+   - Crie `dados-tjsp/controle-diario.csv`, `dados-tjsp/sessoes.csv`, `dados-tjsp/avaliacoes.csv` e `dados-tjsp/banco-aplicadas.csv` apenas com os cabeçalhos oficiais de [esquema-dados-isolados.md](references/esquema-dados-isolados.md) (e tabelas SQL se estiver no OpenBot).
 3. **Gerar os guias e o painel na raiz:**
    - Crie `cronograma-tjsp.md` a partir de `pack-tjsp-2026/cronograma-base-tjsp.md`, ajustando os horários/sprints à carga informada pelo aluno (mantendo intacta a tabela oficial de 70 questões).
    - Crie `plano-notebooklm-tjsp.md` a partir de `pack-tjsp-2026/plano-notebooklm-base-tjsp.md` (se o aluno for usar áudios).
@@ -79,15 +80,17 @@ Siga [esquema-dados-isolados.md](references/esquema-dados-isolados.md), [templat
 
 ---
 
-## 4. Passo 3: Condução de Sprints, Revisão Espaçada e Fechamento do Dia
+## 4. Passo 3: Condução de Sprints, Anti-Repetição Vunesp, Revisão Espaçada e Fechamento do Dia
 
 Todo estudo ativo de cadeira segue o formato de **Sprint Curto (25 a 30 min + 5 min de pausa longe da tela)**:
 
-1. **Abertura do Sprint (máximo 10 a 12 min de leitura guiada):**
-   - **Radar da Prova (2 questões-espelho):** consulte `pack-tjsp-2026/radar-pegadinhas-vunesp.md` (quando aplicável) e mostre rapidamente como a banca cobra e o que costuma trocar nas alternativas.
-   - **Fonte Primária / Regra Cirúrgica:** entregue apenas os artigos ou regras vigentes do microtópico (incluindo LC nº 1.441/2026 e ADIs 7156/7236 STF 2026 quando aplicável). Proibido gerar resumos prolixos ou formatos rejeitados.
-2. **Tiro Cronometrado (6 a 10 questões reais):**
-   - Elabore ou selecione questões fiéis ao nível e estilo Vunesp.
+0. **Planejamento Silencioso Anti-Repetição (`scripts/planejar_sprint.py`):**
+   - Execute `python3 scripts/planejar_sprint.py <CODIGO_TOPICO>` antes de gerar o sprint e siga [guia-engenharia-questoes-vunesp.md](references/guia-engenharia-questoes-vunesp.md) (respeitando micro-unidades inéditas, blacklist de cooldown, cotas de arquétipos Vunesp, distratores simétricos e trava anti-spoiler de provas futuras).
+1. **Abertura do Sprint (Modo Misto vs. Modo Frio-Primeiro):**
+   - **Modo Misto (micro-unidades inéditas):** entregue **Radar da Prova (2 questões-espelho)** (consultando `pack-tjsp-2026/radar-pegadinhas-vunesp.md`) + **Fonte Primária / Regra Cirúrgica** cobrindo **apenas** as micro-unidades inéditas do sprint (incluindo LC nº 1.441/2026 e ADIs 7156/7236 STF 2026 quando aplicável; nunca dê cola dos slots marcados `[SEM COLA NO PASSO 2]`).
+   - **Modo Frio-Primeiro (revisões com ≥60% de cobertura granular):** pule o resumo prévio e dispare direto o Tiro Cronometrado, entregando a lei seca/regra **apenas dos erros** após a correção.
+2. **Tiro Cronometrado (6 a 10 questões padrão real Vunesp):**
+   - Elabore questões fiéis ao DNA da banca (casos hipotéticos com personagens em Direito, texto curto inédito ancorando LP, problemas multi-etapa em Matemática e rastreamento passo a passo em Informática).
    - **Regra inegociável:** **NUNCA entregue o gabarito nem os comentários junto com as questões.** Aguarde as respostas (`1-?`, `2-?`...) e os minutos gastos.
 3. **Correção Cirúrgica + Revisão Espaçada + Registro Imediato:**
    - Mostre o acerto percentual e o tempo gasto logo na primeira linha.
@@ -98,6 +101,7 @@ Todo estudo ativo de cadeira segue o formato de **Sprint Curto (25 a 30 min + 5 
        - `< 70%` → **`+1 dia`**
        - `70% a 84,9%` → **`+3 dias`**
        - `>= 85%` → **`+7 dias`** (ou **`+15 dias`** se já houver revisão anterior `>= 85%`)
+     - Registre as micro-unidades aplicadas via `python3 scripts/planejar_sprint.py --registrar ...` (atualizando `dados-<slug>/microtopicos.csv` e `dados-<slug>/banco-aplicadas.csv`).
      - Atualize `dados-<slug>/controle-diario.csv` e regenere `painel-<slug>.md`.
    - **Placar de 1 linha pós-correção:** finalize com **1 linha curta de placar** (`Placar: ciclo X/Y min | média ponderada Z% | próximo passo: ...`).
 4. **Protocolo de Fechamento do Dia (Formato D):**

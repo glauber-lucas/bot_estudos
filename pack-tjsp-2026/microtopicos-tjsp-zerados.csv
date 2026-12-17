@@ -1,0 +1,153 @@
+codigo_topico,codigo_micro,subtema_ou_artigos,peso_vunesp,vezes_cobrado,questoes_feitas,acertos,taxa_pct,ultima_vez,cooldown_ate,status_cobertura
+LP-01,LP-01.01,Compreensão literal vs. inferência/extrapolação em textos jornalísticos e editoriais,Alto,0,0,0,0.0,,,Inedito
+LP-01,LP-01.02,"Ponto de vista do autor, ironia e tom discursivo em crônicas",Alto,0,0,0,0.0,,,Inedito
+LP-01,LP-01.03,Sinônimos e antônimos contextuais (comandos opõe-se / substitui sem prejuízo),Alto,0,0,0,0.0,,,Inedito
+LP-01,LP-01.04,"Sentido próprio vs. sentido figurado (metáfora, metonímia, personificação)",Médio-Alto,0,0,0,0.0,,,Inedito
+LP-01,LP-01.05,"Coesão referencial (anáfora, catáfora, retomada pronominal e lexical)",Alto,0,0,0,0.0,,,Inedito
+LP-01,LP-01.06,"Textos não verbais, charges, tiras e relações implícitas",Médio,0,0,0,0.0,,,Inedito
+LP-02,LP-02.01,"Identificação contextual de classes de palavras (substantivo, adjetivo, advérbio, numeral)",Alto,0,0,0,0.0,,,Inedito
+LP-02,LP-02.02,"Verbos derivados de TER e VIR (manter, conter, obter, deter, intervir, convir)",Alto,0,0,0,0.0,,,Inedito
+LP-02,LP-02.03,"Verbos derivados de VER e PÔR + requerer (virem, previr, propuser, dispuser, requereu)",Alto,0,0,0,0.0,,,Inedito
+LP-02,LP-02.04,"Correlação verbal, imperativo e tempos/modos verbais no período",Médio-Alto,0,0,0,0.0,,,Inedito
+LP-02,LP-02.05,"Pronomes oblíquos (o/a/lo/no/lhe), demonstrativos e relativos (cujo, onde, aonde)",Alto,0,0,0,0.0,,,Inedito
+LP-02,LP-02.06,"Colocação pronominal (próclise, vírgula anulando atrativo, mesóclise, particípio/futuro)",Alto,0,0,0,0.0,,,Inedito
+LP-02,LP-02.07,Conjunções e preposições — valores semânticos e substituição de conectivos,Alto,0,0,0,0.0,,,Inedito
+LP-03,LP-03.01,"Crase — regras gerais, proibições (verbo, masculino, repetidas, indefinido) e facultativas",Alto,0,0,0,0.0,,,Inedito
+LP-03,LP-03.02,"Crase em pronomes relativos (à qual/às quais), demonstrativos (àquele) e locuções femininas",Alto,0,0,0,0.0,,,Inedito
+LP-03,LP-03.03,"Regência verbal VTD vs. VTI (atingir, garantir, implicar, obedecer, assistir, visar, chegar, preferir)",Alto,0,0,0,0.0,,,Inedito
+LP-03,LP-03.04,"Regência verbal pronominal (lembrar/esquecer, distanciar-se, eximir-se) e regência nominal",Alto,0,0,0,0.0,,,Inedito
+LP-03,LP-03.05,"Concordância verbal — impessoais (haver/fazer), existir/ocorrer e partícula SE (PA vs. IIS)",Alto,0,0,0,0.0,,,Inedito
+LP-03,LP-03.06,"Concordância verbal — sujeito composto/posposto, partitivo e verbos manter/dispor/transpor",Médio-Alto,0,0,0,0.0,,,Inedito
+LP-03,LP-03.07,"Concordância nominal — pegadinhas Vunesp (anexo, meio/meia, bastante, alerta, grama/estigma)",Alto,0,0,0,0.0,,,Inedito
+LP-03,LP-03.08,"Pontuação — proibições sujeito-verbo-complemento, aposto e função comparativa de vírgulas",Alto,0,0,0,0.0,,,Inedito
+DC-01,DC-01.01,"Art. 5º I–XV — igualdade, legalidade, expressão, consciência, resposta, profissão e locomoção",Alto,0,0,0,0.0,,,Inedito
+DC-01,DC-01.02,Art. 5º XI–XII — inviolabilidade de domicílio (flagrante vs. mandado diurno) e sigilo de comunicações,Alto,0,0,0,0.0,,,Inedito
+DC-01,DC-01.03,"Art. 5º XVI–XXX — reunião, associações (suspensão vs. dissolução) e propriedade/requisição",Alto,0,0,0,0.0,,,Inedito
+DC-01,DC-01.04,"Art. 5º XXXVI–LXVII — garantias penais, 3TH vs. RAGA, sucessores (XLV), extradição e júri",Alto,0,0,0,0.0,,,Inedito
+DC-01,DC-01.05,"Art. 5º LXVIII–LXXVII — remédios constitucionais (HC, HD, MS individual/coletivo, MI, Ação Popular e custas)",Alto,0,0,0,0.0,,,Inedito
+DC-01,DC-01.06,Art. 5º §3º (Tratados de Direitos Humanos 2 turnos 3/5) e Art. 6º (Direitos Sociais),Alto,0,0,0,0.0,,,Inedito
+DC-01,DC-01.07,"Arts. 7º–11 — direitos trabalhistas (negociação coletiva, jornada, prescrição 5/2a) e sindicatos",Alto,0,0,0,0.0,,,Inedito
+DC-01,DC-01.08,"Arts. 12–13 — nacionalidade (natos, naturalizados, MP3.COM, perda EC 131/23) e língua/símbolos",Alto,0,0,0,0.0,,,Inedito
+DC-02,DC-02.01,"Art. 37 I–V — princípios LIMPE, concurso público (2+2a), cargos em comissão e funções de confiança",Alto,0,0,0,0.0,,,Inedito
+DC-02,DC-02.02,"Art. 37 VI–XV — greve/associação, teto remuneratório e subtetos (Governador/Desembargadores), irredutibilidade",Alto,0,0,0,0.0,,,Inedito
+DC-02,DC-02.03,Art. 37 XVI–XVII — acumulação remunerada de cargos públicos e extensão a autarquias/estatais,Alto,0,0,0,0.0,,,Inedito
+DC-02,DC-02.04,"Art. 37 §§1º–6º — publicidade impessoal, responsabilidade civil objetiva do Estado/regresso e improbidade",Alto,0,0,0,0.0,,,Inedito
+DC-02,DC-02.05,"Arts. 38, 40 e 41 — mandato eletivo, previdência/complementar e estabilidade/perda do cargo/reintegração",Alto,0,0,0,0.0,,,Inedito
+DC-02,DC-02.06,"Art. 92 — órgãos do Poder Judiciário (STF, CNJ, STJ, TST, TRFs, Tribunais/Juízes Militares)",Médio-Alto,0,0,0,0.0,,,Inedito
+DA-01,DA-01.01,"Lei 10.261/68 Arts. 1º–65 — provimento, nomeação, posse e exercício (prorrogação, exoneração vs. sem efeito)",Alto,0,0,0,0.0,,,Inedito
+DA-01,DA-01.02,"Lei 10.261/68 Arts. 29–45 — reintegração (Art. 30), reversão, aproveitamento, readaptação e transferência",Alto,0,0,0,0.0,,,Inedito
+DA-01,DA-01.03,"Lei 10.261/68 Arts. 66–86 — vacância, remoção, substituição e afastamentos (competições esportivas Art. 75)",Médio-Alto,0,0,0,0.0,,,Inedito
+DA-01,DA-01.04,Lei 10.261/68 Arts. 171–175 e 239–240 — férias/licenças e direito de petição/reconsideração/recurso,Alto,0,0,0,0.0,,,Inedito
+DA-01,DA-01.05,Lei 10.261/68 Arts. 241–243 — deveres e proibições do funcionário público estadual,Alto,0,0,0,0.0,,,Inedito
+DA-01,DA-01.06,"Lei 10.261/68 Arts. 245–250 — responsabilidades civil, penal e administrativa e alcance da absolvição",Médio-Alto,0,0,0,0.0,,,Inedito
+DA-01,DA-01.07,"Lei 10.261/68 Arts. 251–255 e 259 — penalidades (repreensão, suspensão convertida em multa 50%/dia, cassação)",Alto,0,0,0,0.0,,,Inedito
+DA-01,DA-01.08,Lei 10.261/68 Arts. 256–257 e 261 — demissão simples vs. a bem do serviço público e prescrição (2a/5a/termo inicial),Alto,0,0,0,0.0,,,Inedito
+DA-01,DA-01.09,"Lei 10.261/68 Arts. 264–323 — apuração preliminar, sindicância, PAD, suspensão preventiva e revisão",Médio-Alto,0,0,0,0.0,,,Inedito
+DA-02,DA-02.01,"LIA Arts. 1º–8º — sujeitos, agentes políticos, particulares, dirigentes de OSC/entidades privadas e sucessores",Alto,0,0,0,0.0,,,Inedito
+DA-02,DA-02.02,"LIA Art. 1º §§1º–8º — dolo específico obrigatório, extinção da culpa e divergência interpretativa",Alto,0,0,0,0.0,,,Inedito
+DA-02,DA-02.03,LIA Arts. 9º e 10 — enriquecimento ilícito (independe de dano) vs. lesão ao erário (dano efetivo),Alto,0,0,0,0.0,,,Inedito
+DA-02,DA-02.04,"LIA Art. 11 — violação a princípios, rol taxativo, lesividade relevante e condutas típicas",Alto,0,0,0,0.0,,,Inedito
+DA-02,DA-02.05,"LIA Art. 12 — tabela de sanções (14a/12a/24x/4a), exceções do Art. 11 e efeitos econômicos/sociais à PJ (§3º)",Alto,0,0,0,0.0,,,Inedito
+DA-02,DA-02.06,"LIA Arts. 17–23 + STF — legitimidade concorrente, ANPC (17-B), indisponibilidade e prescrição 8 anos (STF 2026)",Alto,0,0,0,0.0,,,Inedito
+DP-01,DP-01.01,CP Arts. 293–296 — falsificação de papéis públicos (supressão de carimbo §2º) e selo/sinal público,Médio-Alto,0,0,0,0.0,,,Inedito
+DP-01,DP-01.02,"CP Arts. 297–298 — falsificação de documento público (equiparação/testamento, +1/6) e particular (cartão)",Alto,0,0,0,0.0,,,Inedito
+DP-01,DP-01.03,"CP Arts. 299–300 — falsidade ideológica (documento autêntico/conteúdo falso, registro civil) e falso reconhecimento de firma",Alto,0,0,0,0.0,,,Inedito
+DP-01,DP-01.04,"CP Arts. 301–303 — certidão/atestado ideologicamente falso, atestado médico falso e reprodução de selo",Médio,0,0,0,0.0,,,Inedito
+DP-01,DP-01.05,CP Arts. 304–305 — uso de documento falso (mesma pena) e supressão de documento,Alto,0,0,0,0.0,,,Inedito
+DP-01,DP-01.06,"CP Arts. 307, 308 e 311-A — falsa identidade (subsidiariedade/Súmula 522 STJ), documento alheio e fraudes em certames",Alto,0,0,0,0.0,,,Inedito
+DP-02,DP-02.01,CP Arts. 312–313-B — peculato (apropriação/desvio/furto/culposo/erro) e inserção/modificação de dados em sistemas,Alto,0,0,0,0.0,,,Inedito
+DP-02,DP-02.02,"CP Arts. 314–316 — extravio de livro/documento, emprego irregular de verbas, concussão e excesso de exação",Alto,0,0,0,0.0,,,Inedito
+DP-02,DP-02.03,"CP Arts. 317, 319, 319-A e 320 — corrupção passiva (simples/+1/3/privilegiada), prevaricação e condescendência criminosa",Alto,0,0,0,0.0,,,Inedito
+DP-02,DP-02.04,"CP Arts. 321, 323–327 — advocacia adm., abandono, violação de sigilo funcional e conceito de funcionário público (+1/3)",Alto,0,0,0,0.0,,,Inedito
+DP-02,DP-02.05,"CP Arts. 328–333 — crimes de particular (usurpação, resistência, desobediência, desacato, tráfico de influência, corrupção ativa)",Alto,0,0,0,0.0,,,Inedito
+DP-02,DP-02.06,CP Arts. 336–337 — inutilização de edital/sinal e subtração ou inutilização de livro ou documento,Médio,0,0,0,0.0,,,Inedito
+DP-02,DP-02.07,"CP Arts. 339–343 — denunciação caluniosa, comunicação falsa, autoacusação, falso testemunho/perícia (retratação) e suborno",Alto,0,0,0,0.0,,,Inedito
+DP-02,DP-02.08,"CP Arts. 344–347, 357 e 359 — coação no curso do processo, exercício arbitrário, fraude processual, exploração de prestígio e desobediência a decisão",Médio-Alto,0,0,0,0.0,,,Inedito
+DPP-01,DPP-01.01,CPP Arts. 252 e 255 — impedimento do juiz (próprio juiz testemunha vs. parentes até 3º grau) e afinidade pós-casamento,Alto,0,0,0,0.0,,,Inedito
+DPP-01,DPP-01.02,"CPP Arts. 254, 256, 257–258 e 274 — suspeição do juiz, injúria provocada e extensão ao MP e serventuários",Alto,0,0,0,0.0,,,Inedito
+DPP-01,DPP-01.03,"CPP Arts. 261–267 — acusado, defensor obrigatório, autodefesa, indicação no interrogatório sem procuração e abandono",Alto,0,0,0,0.0,,,Inedito
+DPP-01,DPP-01.04,"CPP Arts. 351–360 — citação por mandado, precatória, militar (chefe do serviço), funcionário público e réu preso pessoalmente",Alto,0,0,0,0.0,,,Inedito
+DPP-01,DPP-01.05,"CPP Arts. 361–366 — citação por hora certa, edital (15 dias) e suspensão do processo e prescrição (Art. 366)",Alto,0,0,0,0.0,,,Inedito
+DPP-01,DPP-01.06,CPP Arts. 370–372 — intimações (defensor constituído via Diário vs. pessoal ao MP e defensor nomeado) e prazos,Alto,0,0,0,0.0,,,Inedito
+DPP-02,DPP-02.01,"CPP Arts. 394–396-A — ritos comum ordinário/sumário/sumariíssimo, prioridade (394-A), recebimento e resposta em 10d",Alto,0,0,0,0.0,,,Inedito
+DPP-02,DPP-02.02,"CPP Arts. 397–405 e 383–384 — absolvição sumária (exceção inimputabilidade), ordem da audiência Art. 400 e emendatio/mutatio",Alto,0,0,0,0.0,,,Inedito
+DPP-02,DPP-02.03,"CPP Arts. 406–497 e 531–538 — procedimento sumário (30d/5 test.) e Júri (pronúncia, impronúncia, desclassificação, plenário)",Médio-Alto,0,0,0,0.0,,,Inedito
+DPP-02,DPP-02.04,"CPP Arts. 563–573 — nulidades (pas de nullité sans grief, interesse de quem deu causa, absolutas vs. relativas)",Alto,0,0,0,0.0,,,Inedito
+DPP-02,DPP-02.05,"CPP Arts. 574–580 e 617 — teoria geral dos recursos (voluntariedade, fungibilidade, recurso de ofício, reformatio in pejus)",Alto,0,0,0,0.0,,,Inedito
+DPP-02,DPP-02.06,"CPP Arts. 581–667 — RESE (5d), Apelação (5d/8d), Embargos de Declaração (2d), Revisão Criminal e Habeas Corpus",Alto,0,0,0,0.0,,,Inedito
+DPP-02,DPP-02.07,"Lei 9.099/95 Arts. 60–83, 88 e 89 — JECRIM (IMPO ≤2a, composição irrecorrível, transação 5a, apelação/resposta 10d, ED 5d, sursis)",Alto,0,0,0,0.0,,,Inedito
+DPC-01,DPC-01.01,"CPC Arts. 144–148 — impedimento (rol taxativo/fato superveniente vedado) vs. suspeição, arguição 15d e auxiliares",Alto,0,0,0,0.0,,,Inedito
+DPC-01,DPC-01.02,"CPC Arts. 188–211 — forma dos atos, segredo de justiça (Art. 189), negócio jurídico processual (Art. 190) e atos do escrivão",Médio-Alto,0,0,0,0.0,,,Inedito
+DPC-01,DPC-01.03,"CPC Arts. 212–217 — tempo/lugar dos atos (6h–20h, penhora/citação sábados/feriados/noite, protocolo eletrônico até 24h)",Alto,0,0,0,0.0,,,Inedito
+DPC-01,DPC-01.04,"CPC Arts. 218–235 — prazos úteis, recesso (20/12–20/01), dilatórios por acordo, prazo em dobro autos físicos e termo inicial",Alto,0,0,0,0.0,,,Inedito
+DPC-01,DPC-01.05,"CPC Arts. 238–259 — citação (efeitos, impedimentos noivos/luto/doente, correio vs. oficial, hora certa e edital)",Alto,0,0,0,0.0,,,Inedito
+DPC-01,DPC-01.06,"CPC Arts. 269–275 — intimações (meio eletrônico, Diário de Justiça, advogado, Fazenda/MP/DP e nulidades)",Médio-Alto,0,0,0,0.0,,,Inedito
+DPC-02,DPC-02.01,"CPC Arts. 294–304 — tutela antecipada antecedente, aditamento 15d, estabilização e ação revisional em 2 anos",Alto,0,0,0,0.0,,,Inedito
+DPC-02,DPC-02.02,CPC Arts. 305–311 — tutela cautelar antecedente (pedido principal 30d) e tutela de evidência (sem perigo de dano),Alto,0,0,0,0.0,,,Inedito
+DPC-02,DPC-02.03,"CPC Arts. 318–334 — petição inicial, emenda 15d, improcedência liminar (Art. 332) e audiência de conciliação (desinteresse 10d)",Alto,0,0,0,0.0,,,Inedito
+DPC-02,DPC-02.04,"CPC Arts. 335–346 — contestação (15d), reconvenção e revelia (efeitos, exceções, intervenção do revel e prazos)",Alto,0,0,0,0.0,,,Inedito
+DPC-02,DPC-02.05,"CPC Arts. 354–463 — julgamento antecipado, saneamento e provas (ônus, depoimento pessoal/confissão, testemunhas)",Médio-Alto,0,0,0,0.0,,,Inedito
+DPC-02,DPC-02.06,CPC Arts. 485–508 — sentença sem mérito (desistência pós-contestação) vs. com mérito (prescrição/decadência) e coisa julgada,Alto,0,0,0,0.0,,,Inedito
+DPC-02,DPC-02.07,"CPC Arts. 513–527 — cumprimento de sentença quantia certa (15d, multa+honorários 10%, pagamento parcial e impugnação)",Alto,0,0,0,0.0,,,Inedito
+DPC-02,DPC-02.08,"CPC Arts. 528–538 — cumprimento de alimentos (execução provisória, 3d, prisão 1–3m, desconto 50%) e obrigação de fazer/entregar",Alto,0,0,0,0.0,,,Inedito
+DPC-02,DPC-02.09,"CPC Arts. 994–1.008 — teoria geral dos recursos, desistência sem anuência (Art. 998), prazos 15d/5d e morte do advogado (Art. 1.004)",Alto,0,0,0,0.0,,,Inedito
+DPC-02,DPC-02.10,"CPC Arts. 1.009–1.026 — apelação (efeito suspensivo/exceções), agravo de instrumento (Art. 1.015), agravo interno e ED (interrompem)",Alto,0,0,0,0.0,,,Inedito
+DPC-02,DPC-02.11,"Lei 9.099/95 Arts. 3º–19 — JEC (40 SM, partes/soc. crédito, advogado >20 SM, pedido oral/alternativo, conciliação 15d, contraposto)",Alto,0,0,0,0.0,,,Inedito
+DPC-02,DPC-02.12,"Lei 12.153/09 — JEFP (60 SM, competência absoluta, autores PF/ME/EPP, prazo 10d sem dobro, sem reexame necessário, RPV 60d)",Alto,0,0,0,0.0,,,Inedito
+LI-01,LI-01.01,"Res. TJSP 850/2021 — teletrabalho: natureza facultativa (não é direito subjetivo), estágio probatório, limites % e custeio",Alto,0,0,0,0.0,,,Inedito
+LI-01,LI-01.02,"Res. TJSP 850/2021 — metas, auxílio-transporte (perde) vs. alimentação (mantém), vedação de hora extra/banco e revogação",Alto,0,0,0,0.0,,,Inedito
+LI-01,LI-01.03,"Res. TJSP 963/2025 — eproc: governança, desenvolvimento colaborativo, NGN (interno) vs. Comitê Interinstitucional (externos)",Alto,0,0,0,0.0,,,Inedito
+LI-01,LI-01.04,"Res. TJSP 963/2025 — eproc: implantação, sistema legado (e-SAJ) para antigos/incidentes, protocolo equivocado e migração",Alto,0,0,0,0.0,,,Inedito
+LI-02,LI-02.01,"LC 1.111/2010 — estrutura da carreira, jornada 40h, progressão vs. promoção e avaliação de desempenho",Médio-Alto,0,0,0,0.0,,,Inedito
+LI-02,LI-02.02,"LC 1.111/2010 + LC 1.441/2026 — Adicional de Qualificação (7,5/10/15/20%) e requisitos para cargos de chefia/seção judiciária",Alto,0,0,0,0.0,,,Inedito
+LI-02,LI-02.03,"RITJSP — direção (2 anos sem reeleição), Órgão Especial (25) e Conselho Superior da Magistratura (CSM)",Médio-Alto,0,0,0,0.0,,,Inedito
+LI-02,LI-02.04,"RITJSP — sessões, pauta de julgamento, feitos sem pauta (HC/ED), feriado/sessão seguinte e ata",Alto,0,0,0,0.0,,,Inedito
+LI-02,LI-02.05,"RITJSP — ausência do relator, ordem de votação, correntes divergentes e quóruns",Médio-Alto,0,0,0,0.0,,,Inedito
+NC-01,NC-01.01,NSCGJ Cap. II — função correcional (ordinária/extraordinária/visita) e sindicâncias no SAJ sob segredo de justiça,Alto,0,0,0,0.0,,,Inedito
+NC-01,NC-01.02,"NSCGJ Cap. III — sistema informatizado, senhas pessoais/intransferíveis e sigilo de testemunhas/vítimas",Alto,0,0,0,0.0,,,Inedito
+NC-01,NC-01.03,"NSCGJ Cap. III — livros e classificadores obrigatórios (Livro de Visitas e Correições, carga, registro) e ordem dos serviços",Médio-Alto,0,0,0,0.0,,,Inedito
+NC-01,NC-01.04,"NSCGJ Cap. III — assinatura de ofícios de comunicação (escrivão/escrevente vs. juiz: autoridades, sigilo fiscal/bancário)",Alto,0,0,0,0.0,,,Inedito
+NC-01,NC-01.05,"NSCGJ Cap. III — acesso aos autos no balcão, carga, certidões, prazos cartorários de conclusão e expedição",Médio-Alto,0,0,0,0.0,,,Inedito
+NC-01,NC-01.06,"NSCGJ Cap. III — guarda de objetos de inviável entranhamento (escrivão), cartas precatórias e arquivamento",Alto,0,0,0,0.0,,,Inedito
+NC-02,NC-02.01,"NSCGJ Cap. XI — peticionamento eletrônico, responsabilidade do peticionante, guarda de originais e vedação de impressão",Alto,0,0,0,0.0,,,Inedito
+NC-02,NC-02.02,"NSCGJ Cap. XI — indisponibilidade do sistema (prorrogação 1º dia útil), fracionamento em PDF e peça ilegível",Alto,0,0,0,0.0,,,Inedito
+NC-02,NC-02.03,NSCGJ Cap. XI — segredo de justiça/sigilo no processo eletrônico e níveis de acesso,Médio-Alto,0,0,0,0.0,,,Inedito
+NC-02,NC-02.04,"NSCGJ Cap. XI — mandados, ofícios e precatórias eletrônicos e digitalização/descarte",Médio-Alto,0,0,0,0.0,,,Inedito
+INF-01,INF-01.01,"Windows 10/11 — Explorador de Arquivos, arrastar (mover vs. copiar), atalhos e busca com curingas (ind* / ?)",Alto,0,0,0,0.0,,,Inedito
+INF-01,INF-01.02,"Word 365 — rastreamento sequencial de formatação (negrito/itálico/sublinhado), listas numeradas e viúva/órfã",Alto,0,0,0,0.0,,,Inedito
+INF-01,INF-01.03,"Word 365 — tabelas (Converter texto em tabela), layout/quebras, cabeçalho/rodapé e revisão/alterações",Médio-Alto,0,0,0,0.0,,,Inedito
+INF-01,INF-01.04,Excel 365 — referências relativas/absolutas ($A$1) e mistas (A$2:B$4) ao arrastar + ordenação (números antes de texto),Alto,0,0,0,0.0,,,Inedito
+INF-01,INF-01.05,"Excel 365 — fórmulas combinadas (=PROCV, =SE, =MAIOR, =MENOR, =CONT.SE, =SOMASE, =SOMA)",Alto,0,0,0,0.0,,,Inedito
+INF-01,INF-01.06,"Excel 365 — gráficos, filtros, formatação condicional, congelar painéis e macros",Médio,0,0,0,0.0,,,Inedito
+INF-02,INF-02.01,"E-mail (Gmail/Outlook) — Para/Cc/Cco, contagem em cadeia de Responder a Todos, anexos após envio e protocolos",Alto,0,0,0,0.0,,,Inedito
+INF-02,INF-02.02,"Internet e Navegadores — URL, HTTPS, cookies/cache, guia anônima e atalhos (Ctrl+Shift+T, Ctrl+H)",Médio-Alto,0,0,0,0.0,,,Inedito
+INF-02,INF-02.03,"Buscadores (Google) — operadores avançados (intext:, allintext:, site:, filetype:, aspas, exclusão)",Alto,0,0,0,0.0,,,Inedito
+INF-02,INF-02.04,"MS Teams — menções (@fulano), chat 1:1 (OneDrive) vs. Canal (SharePoint), Breakout Rooms e reuniões",Alto,0,0,0,0.0,,,Inedito
+INF-02,INF-02.05,"OneDrive no Windows 11 — ícones de sincronização, Arquivos Sob Demanda (liberação por falta de espaço) e compartilhamento",Alto,0,0,0,0.0,,,Inedito
+RLM-01,RLM-01.01,"Proposições, conectivos e tabela-verdade (dedução de valores a partir de condicional falsa)",Alto,0,0,0,0.0,,,Inedito
+RLM-01,RLM-01.02,Equivalências lógicas da condicional (Contrapositiva e NEYMAR) e da bicondicional,Alto,0,0,0,0.0,,,Inedito
+RLM-01,RLM-01.03,Negações compostas — De Morgan e negação da condicional (MANÉ com proposição composta),Alto,0,0,0,0.0,,,Inedito
+RLM-01,RLM-01.04,"Quantificadores lógicos (Todo, Algum, Nenhum) — negações e equivalências",Alto,0,0,0,0.0,,,Inedito
+RLM-01,RLM-01.05,Argumentação dedutiva e encadeamento de condicionais (silogismos),Médio-Alto,0,0,0,0.0,,,Inedito
+RLM-02,RLM-02.01,Diagramas lógicos (Venn — 2 e 3 conjuntos) e inclusão de classes,Alto,0,0,0,0.0,,,Inedito
+RLM-02,RLM-02.02,"Sequências numéricas/figurais, cíclicas, por dígitos ou intercaladas (termo N / posição do 0)",Alto,0,0,0,0.0,,,Inedito
+RLM-02,RLM-02.03,Verdades e mentiras com ordem de chegada / classificação,Alto,0,0,0,0.0,,,Inedito
+RLM-02,RLM-02.04,Relações arbitrárias — mesa circular (esquerda/direita) e associação lógica (lojas/filiais/pessoas),Alto,0,0,0,0.0,,,Inedito
+RLM-02,RLM-02.05,"Casa dos pombos, contagem lógica e dedução aritmética",Médio,0,0,0,0.0,,,Inedito
+MAT-01,MAT-01.01,"Operações com reais, frações, MMC e MDC em situações-problema",Médio-Alto,0,0,0,0.0,,,Inedito
+MAT-01,MAT-01.02,Razão e proporção multi-etapa (com conjuntos/interseção ou diferença de grupos),Alto,0,0,0,0.0,,,Inedito
+MAT-01,MAT-01.03,"Porcentagem multi-etapa (descontos sucessivos, percentual + taxa diária restante)",Alto,0,0,0,0.0,,,Inedito
+MAT-01,MAT-01.04,Regra de três simples e composta (direta e inversa),Alto,0,0,0,0.0,,,Inedito
+MAT-01,MAT-01.05,Média aritmética simples/ponderada sequencial e Juros simples,Alto,0,0,0,0.0,,,Inedito
+MAT-02,MAT-02.01,Equações de 1º e 2º graus em situações-problema (lucro/custo/combos),Alto,0,0,0,0.0,,,Inedito
+MAT-02,MAT-02.02,Sistemas lineares de 1º grau (2 ou 3 variáveis),Alto,0,0,0,0.0,,,Inedito
+MAT-02,MAT-02.03,"Geometria plana — perímetro e área de figuras compostas (retângulos em quadrado, área remanescente, trapézio)",Alto,0,0,0,0.0,,,Inedito
+MAT-02,MAT-02.04,Teorema de Pitágoras (trios + perímetro/área) e ângulos,Alto,0,0,0,0.0,,,Inedito
+MAT-02,MAT-02.05,"Volume (paralelepípedo/cubo, m³ ↔ litros), medidas de tempo e tabelas/gráficos",Médio-Alto,0,0,0,0.0,,,Inedito
+ATU-01,ATU-01.01,"Estatuto PCD (Arts. 1º–5º) — conceito de PcD, avaliação biopsicossocial, barreiras e desenho universal",Alto,0,0,0,0.0,,,Inedito
+ATU-01,ATU-01.02,"Estatuto PCD (Arts. 6º–13) — capacidade civil plena (adoção), atendimento prioritário (limites acompanhante), curatela e pesquisa",Alto,0,0,0,0.0,,,Inedito
+ATU-01,ATU-01.03,"Estatuto PCD (Arts. 34–38) — direito ao trabalho, trabalho apoiado e vedação de discriminação",Médio-Alto,0,0,0,0.0,,,Inedito
+ATU-01,ATU-01.04,"Atualidades Brasil e Mundo (geopolítica, economia/tributação, tecnologia/segurança digital e políticas públicas)",Alto,0,0,0,0.0,,,Inedito
+RED-01,RED-01.01,"Estrutura Vunesp — tese explícita, recorte do tema (evitar tangenciamento) e uso produtivo da coletânea",Alto,0,0,0,0.0,,,Inedito
+RED-01,RED-01.02,"Progressão argumentativa, repertório pertinente, impessoalidade (3ª pessoa) e coesão",Alto,0,0,0,0.0,,,Inedito
+RED-01,RED-01.03,"Conclusão Vunesp (sem intervenção obrigatória), extensão >20 linhas (alvo 25–30) e revisão gramatical",Alto,0,0,0,0.0,,,Inedito

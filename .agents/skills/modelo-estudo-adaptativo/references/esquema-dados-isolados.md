@@ -64,6 +64,11 @@ Arquivo Markdown na raiz atualizado após cada sessão para leitura humana rápi
 * ...
 ```
 
+### F. Registros Granulares Anti-Repetição (Opcional / Recomendado)
+Quando o perfil usa rotação de micro-unidades via `scripts/planejar_sprint.py`, mantém 2 CSVs auxiliares em `dados-<slug>/`:
+- `microtopicos.csv`: `codigo_topico,codigo_micro,subtema_ou_artigos,peso_vunesp,vezes_cobrado,questoes_feitas,acertos,taxa_pct,ultima_vez,cooldown_ate,status_cobertura`
+- `banco-aplicadas.csv`: `data,sprint,codigo_topico,codigo_micro,modo,arquetipo_vunesp,nucleo_cobrado,gabarito,acertou`
+
 ---
 
 ## 2. Padrão de Atualização Pós-Sessão
@@ -72,7 +77,8 @@ Ao corrigir uma bateria ou receber o relato de um sprint:
 1. Acrescentar ou atualizar a linha do sprint em `dados-<slug>/sessoes.csv` com `tempo_minutos`, `questoes_feitas`, `questoes_certas`, `questoes_erradas`, `taxa_acerto_pct`, `motivo_principal_erro` e `pontos_fracos`.
 2. Somar o tempo, questões feitas e acertos no tópico correspondente em `dados-<slug>/matriz.csv`, recalculando `taxa_acerto_pct`, incrementando `fontes_lidas` (quando houver leitura de fonte primária, lei seca ou documentação) e atualizando `ultima_revisao` e `proxima_revisao`.
 3. Somar `tempo_minutos` na linha da data atual em `dados-<slug>/controle-diario.csv`, recalculando `saldo_dia_minutos` (`realizado_minutos - meta_minutos`) e classificando `status` (comparando com `meta_minutos` e `piso_emergencia_min`).
-4. Atualizar o resumo e o caderno de erros em `painel-<slug>.md`.
+4. Registrar as questões aplicadas via `python3 scripts/planejar_sprint.py --registrar ...` (atualizando `microtopicos.csv` e `banco-aplicadas.csv`, quando ativos).
+5. Atualizar o resumo e o caderno de erros em `painel-<slug>.md`.
 
 ---
 

@@ -1083,6 +1083,7 @@ def build_briefing(
     diario_rows = read_csv_rows(dados_dir / "controle-diario.csv") if dados_dir else []
     sessoes_rows = read_csv_rows(dados_dir / "sessoes.csv") if dados_dir else []
     avaliacoes_rows = read_csv_rows(dados_dir / "avaliacoes.csv") if dados_dir else []
+    micro_rows = read_csv_rows(dados_dir / "microtopicos.csv") if dados_dir else []
 
     controle = analyze_controle_diario(diario_rows, perfil, data_ref, hora_ref, ciclo_override)
     data_ciclo = dt.date.fromisoformat(controle["data_ciclo"])
@@ -1098,6 +1099,33 @@ def build_briefing(
         else {"encontrado": False, "cadernos": [], "episodios": [], "sugestoes_audio": []}
     )
     erros_ativos = parse_caderno_erros(root / f"painel-{slug}.md") if slug else []
+
+    micro_cobertura = None
+    if micro_rows:
+        total_m = len(micro_rows)
+        cobertos_m = sum(1 for m in micro_rows if parse_int_safe(m.get("vezes_cobrado")) > 0)
+        ineditos_m = total_m - cobertos_m
+        buracos = sorted(
+            (
+                {
+                    "codigo_topico": cod,
+                    "ineditos": sum(
+                        1 for m in micro_rows
+                        if m.get("codigo_topico") == cod and parse_int_safe(m.get("vezes_cobrado")) == 0
+                    ),
+                    "total": sum(1 for m in micro_rows if m.get("codigo_topico") == cod),
+                }
+                for cod in sorted({m.get("codigo_topico", "") for m in micro_rows if m.get("codigo_topico")})
+            ),
+            key=lambda x: (-x["ineditos"], x["codigo_topico"]),
+        )[:5]
+        micro_cobertura = {
+            "total": total_m,
+            "cobertos": cobertos_m,
+            "ineditos": ineditos_m,
+            "pct": round((cobertos_m / total_m) * 100.0, 1) if total_m else 0.0,
+            "buracos_cegos": [b for b in buracos if b["ineditos"] > 0],
+        }
 
     return {
         "perfil_encontrado": True,
@@ -1117,7 +1145,7 @@ def build_briefing(
             for key, val in matriz.items()
             if key not in ("codigos_conhecidos", "topicos_pendentes")
         }
-        | {"total_pendentes": len(matriz.get("topicos_pendentes", []))},
+        | {"total_pendentes": len(matriz.get("topicos_pendentes", [])), "micro_cobertura": micro_cobertura},
         "sessoes": sessoes,
         "avaliacoes": avaliacoes,
         "notebooklm": {
@@ -1179,6 +1207,13 @@ def format_text_report(payload: dict[str, Any]) -> str:
             f"revisoes_vencidas: {len(m['revisoes_vencidas'])} | criticos(<70%): {len(m['topicos_criticos'])}"
         ),
     ]
+    if m.get("micro_cobertura"):
+        mc = m["micro_cobertura"]
+        buracos = ", ".join(f"{b['codigo_topico']} ({b['ineditos']}/{b['total']})" for b in mc["buracos_cegos"])
+        lines.append(
+            f"micro_cobertura: {mc['cobertos']}/{mc['total']} ({mc['pct']}%) | "
+            f"ineditas: {mc['ineditos']}" + (f" | buracos_cegos: {buracos}" if buracos else "")
+        )
     if c.get("ultimo_dia_ativo"):
         u = c["ultimo_dia_ativo"]
         lines.append(
